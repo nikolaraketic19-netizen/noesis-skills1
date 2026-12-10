@@ -48,6 +48,20 @@ Output: `beats.json`, one object per beat:
 8. **Openings:** for review, produce three 10-15 s openings from three different hooks, each with a different
    sound idea (silence-then-hit, heartbeat build, voice-only whisper).
 
+## Visual modes for long form (rotate them)
+
+A 20-minute episode cannot be 20 minutes of one look. Rotate between these modes, changing at least every 2-3
+minutes, and use a mode change as the sag-point pattern interrupt:
+
+| Mode | Use for |
+|---|---|
+| Animated vase scene (cairo renderer) | Story events: action, dialogue, turns |
+| Map (terracotta on black, animated routes) | Journeys, wars, where a myth came from (Hittite Anatolia to Greece) |
+| Family tree / cast card | When 4+ characters are in play; recaps at act breaks |
+| Museum object insert (public domain photo, slow parallax) | Source twists: "this is the actual vase", Met Open Access (CC0) and Wikimedia Commons PD only, credited |
+| Text of the source (a line of Hesiod on parchment texture) | Quoting the oldest version |
+| Chapter card | Every chapter start, 2-3 s |
+
 ## Hand-off
 
 `beats.json` drives `noesis-voice` (performance per beat), `noesis-sound` (cue list), and `noesis-editor` (scene

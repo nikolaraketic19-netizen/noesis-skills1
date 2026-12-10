@@ -30,10 +30,20 @@ An internal quality gate, not a virality prediction. Be the harshest honest revi
 | Originality | 10 | Generic retelling any channel could make | The episode's own sourced finding and conclusion; NOESIS voice |
 | Ending and engagement | 5 | Multiple CTAs or bait | One real question or next-episode tease, under 15 s |
 
+**Long-form checks (12-30 min)** that feed the scores above:
+- Pacing: `script_lint.py` reports no re-hook gap over 120 s and 4+ re-hooks in the first 2 minutes.
+- Curiosity: every chapter ends on a forward-pointing line; the sag point (40-60%) holds the biggest twist.
+- Emotional dynamics: a breather follows every peak; the narrator reacts (about one aside per minute) and 3-6
+  character lines are heard, not described.
+- Visual storytelling: the visual mode changes at least every 2-3 minutes (animated scene, map, family tree,
+  museum object, chapter card); no single mode runs over 4 minutes.
+- Originality: the episode's own source twist is stated, sourced, and different from the series' other parts.
+
 **Hard fails** (episode fails regardless of score):
 - A factual claim with no ledger entry, or a dramatized detail stated as historical fact.
 - Any banned AI phrase pattern from the storyteller skill left in the voiced script.
 - The title's promise is not delivered.
+- A saga part that does not end on a door into the next part, or a standalone with no closed bookend loop.
 - (Cut mode) a technical QA failure from the editor or sound skill.
 
 ## Output: `critique_script.md` or `critique_cut.md`

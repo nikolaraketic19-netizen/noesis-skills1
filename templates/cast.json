@@ -1,0 +1,19 @@
+{
+ "_note": "Gemini designed voice ids live in nikola's Google AI project (1-year TTL). Recreate with the descriptions in skills/noesis-voice/SKILL.md if they expire.",
+ "NARRATOR": {
+  "voice": "voice_5felymlhjkoq",
+  "style": ""
+ },
+ "KRONOS": {
+  "voice": "voice_tqyczc3ylbaw",
+  "style": ""
+ },
+ "RHEA": {
+  "voice": "voice_dnhmn4dygxz7",
+  "style": ""
+ },
+ "_alternates": {
+  "narrator_b_british": "voice_s40rbkla28pl",
+  "narrator_c_energetic": "voice_omz3rdw1m4gu"
+ }
+}
