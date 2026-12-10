@@ -30,7 +30,7 @@ import urllib.request
 import wave
 
 API = "https://generativelanguage.googleapis.com/v1beta/models/{model}:generateContent"
-BEAT_RE = re.compile(r"^(b\d+)\s+(?:@(\w+)\s+)?\[([^\]]*)\]\s*(.*)$")
+BEAT_RE = re.compile(r"^(b\d+[a-z]?)\s+(?:@(\w+)\s+)?\[([^\]]*)\]\s*(.*)$")
 RATE = 24000
 
 PACE = {"very slow": "very slowly", "slow": "slowly", "medium": "at a natural pace", "normal": "at a natural pace",
@@ -172,9 +172,9 @@ def runs(beats, max_words=450):
 def in_range(bid, rng):
     if not rng:
         return True
+    num = lambda x: int(re.match(r"b(\d+)", x).group(1))
     a, _, b = rng.partition("-")
-    n = int(bid[1:])
-    return int(a[1:]) <= n <= int((b or a)[1:])
+    return num(a) <= num(bid) <= num(b or a)
 
 
 def main():

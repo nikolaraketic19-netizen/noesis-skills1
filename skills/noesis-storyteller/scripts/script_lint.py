@@ -32,7 +32,7 @@ BANNED_PATTERNS = [
     (r"—|–| -- ", "dash (TTS pauses badly; use comma or full stop)"),
 ]
 
-BEAT_RE = re.compile(r"^(b\d+)\s+(?:@(\w+)\s+)?\[([^\]]*)\]\s*(.*)$")
+BEAT_RE = re.compile(r"^(b\d+[a-z]?)\s+(?:@(\w+)\s+)?\[([^\]]*)\]\s*(.*)$")
 PAUSE_RE = re.compile(r"^beat\s*([\d.]+)?$")
 
 

@@ -9,8 +9,8 @@ An internal quality gate, not a virality prediction. Be the harshest honest revi
 
 ## How to judge
 
-1. **Independence.** Judge as if someone else wrote it. If possible, run the critic in a fresh subagent or a new
-   session that sees only the files, not the writing conversation.
+1. **Independence.** Judge as if someone else wrote it. Get a second opinion from a different model with
+   `scripts/gemini_critic.py` (free Gemini tier), and read both critiques before revising.
 2. **Evidence or zero.** Every score cites the line, beat or timestamp it is based on. No evidence, no points.
 3. **Read it aloud in your head at speaking pace** (about 150 words per minute) and note where attention would drift.
 4. **Score each criterion with the anchors below**, sum, then apply the hard fails.
