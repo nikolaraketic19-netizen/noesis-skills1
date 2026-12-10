@@ -1,0 +1,10 @@
+{
+  "sr": 48000,
+  "narration": "../vo/narration.wav",
+  "music": [{"file": "music/ch1_bed.wav", "at": 0.0, "gain_db": -6, "fade_in": 2, "fade_out": 3, "until": 95.0}],
+  "ambience": [{"file": "amb/cave_wind.wav", "at": 0.0, "gain_db": -18, "loop": true, "until": 120.0, "fade_in": 1, "fade_out": 2}],
+  "foley": [{"file": "sfx/step_stone_1.wav", "at": 12.40, "gain_db": -10, "align": "peak"}],
+  "sfx": [{"file": "sfx/sub_drop.wav", "at": 4.10, "gain_db": -3, "align": "peak"}],
+  "silence": [[50.2, 51.0]],
+  "duck": {"music_db": -12, "ambience_db": -6, "attack": 0.08, "release": 0.6, "merge_gap": 0.6}
+}

@@ -1,0 +1,15 @@
+[
+  {"id": "b01", "line": "He had one rule.", "emotion": "dread", "intensity": 6,
+   "voice": {"pace": "slow", "volume": "low", "pause_after_s": 0.9, "emphasis": ["one"]},
+   "shot": {"size": "close", "angle": "eye", "camera": "hold", "duration_hint_s": 2.5},
+   "layers": ["bg: black", "fg: Orpheus profile, lyre"], "action": "Orpheus lifts his head",
+   "sound": {"ambience": null, "foley": "single lyre string", "sfx": null, "music": "silence"},
+   "on_screen_text": null, "renderer": "episode.portrait()"},
+  {"id": "b02", "line": "Don't look back.", "emotion": "tension", "intensity": 8,
+   "voice": {"pace": "slow", "volume": "whisper", "pause_after_s": 1.2, "emphasis": ["back"]},
+   "shot": {"size": "wide", "angle": "low", "camera": "slow pull-back 3%", "duration_hint_s": 3},
+   "layers": ["bg: underworld rock (0.2)", "mid: slope (0.5)", "fg: Orpheus, Eurydice behind (1.0)"],
+   "action": "Eurydice's silhouette appears behind him",
+   "sound": {"ambience": "cave wind", "foley": "two sets of steps", "sfx": "sub drop on 'back'", "music": "low string enters"},
+   "on_screen_text": null, "renderer": "episode.walk_up()"}
+]
